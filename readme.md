@@ -1,4 +1,4 @@
-# Jenkins 101 — Team SkyOps
+# Jenkins Avinash
 
 ![Jenkins](https://img.shields.io/badge/Jenkins-Automation-red?logo=jenkins&logoColor=white)
 ![Build](https://img.shields.io/badge/Build-Passing-brightgreen)
@@ -10,7 +10,7 @@
 
 ## Overview
 
-Welcome to **Jenkins 101**, created by **Team SkyOps**.  
+Welcome to **Jenkins **, created by **Avinash**.  
 This guide helps beginners rapidly understand **Jenkins installation, setup, and CI/CD basics** using an AWS EC2 instance.
 
 If you're new to DevOps, this is your starting point to master one of the most widely used automation tools on the planet.
